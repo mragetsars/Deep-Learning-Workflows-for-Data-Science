@@ -1,0 +1,20 @@
+{
+  "split_sizes": {
+    "train": 14448,
+    "validation": 3096,
+    "test": 3096
+  },
+  "baseline": {
+    "MAE": 0.41177770495414734,
+    "RMSE": 0.5773712347815915,
+    "R2": 0.7478976845741272
+  },
+  "enhanced": {
+    "MAE": 0.35258913040161133,
+    "RMSE": 0.5049002550310717,
+    "R2": 0.8072130084037781
+  },
+  "best_model": "Enhanced MLP",
+  "baseline_epochs": 50,
+  "enhanced_epochs": 60
+}
